@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #c7d2fe, #fbcfe8);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  background: #ffffff;
+  padding: 20px;
+  width: 320px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+#status {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.cell {
+  height: 90px;
+  border-radius: 8px;
+  border: 2px solid #93c5fd;
+  font-size: 34px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: #eff6ff;
+}
+
+.cell:hover {
+  background: #dbeafe;
+}
+
+.cell.X {
+  color: #16a34a;
+}
+
+.cell.O {
+  color: #ea580c;
+}
+
+button {
+  margin-top: 15px;
+  padding: 9px 16px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  width: 260px;
+}
+
+.popup-content h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+/* Dark Mode */
+body.dark {
+  background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+body.dark .container {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+body.dark h1 {
+  color: #38bdf8;
+}
+
+body.dark #status {
+  color: #cbd5e1;
+}
+
+body.dark .cell {
+  background: #020617;
+  border: 2px solid #334155;
+}
+
+body.dark .cell:hover {
+  background: #1e293b;
+}
+
+body.dark button {
+  background: #38bdf8;
+  color: #020617;
+}
+
+body.dark button:hover {
+  background: #0ea5e9;
+}
+
+body.dark .popup-content {
+  background: #020617;
+  color: #e5e7eb;
+}
+
